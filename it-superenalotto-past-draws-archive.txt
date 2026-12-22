@@ -1,5 +1,6 @@
 Archivio estrazioni SuperEnalotto
 Data	SERIE							JOLLY	Superstar
+2026/12/21	11	18	19	52	59	77		14	05
 2026/12/19	13	22	41	49	63	89		54	47
 2026/12/18	05	06	16	20	66	67		30	81
 2026/12/17	10	38	41	51	55	60		39	09
